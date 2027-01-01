@@ -1,0 +1,128 @@
+{
+  "resume_skills": [
+    "agile",
+    "business analysis",
+    "communication",
+    "css",
+    "data analysis",
+    "etl",
+    "excel",
+    "flask",
+    "git",
+    "html",
+    "javascript",
+    "linux",
+    "llm",
+    "machine learning",
+    "nlp",
+    "postgresql",
+    "python",
+    "rag",
+    "react",
+    "rest api",
+    "sql",
+    "sqlite",
+    "statistics",
+    "testing"
+  ],
+  "ranked_jobs": [
+    {
+      "title": "Software Developer",
+      "company": "Example Tech (synthetic)",
+      "tfidf_cosine": 0.3522,
+      "skill_match_pct": 100.0,
+      "combined_score": 0.6113,
+      "matched_skills": [
+        "agile",
+        "css",
+        "git",
+        "html",
+        "javascript",
+        "python",
+        "react",
+        "rest api",
+        "sql",
+        "testing"
+      ],
+      "missing_skills": []
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Example Analytics (synthetic)",
+      "tfidf_cosine": 0.3137,
+      "skill_match_pct": 77.8,
+      "combined_score": 0.4994,
+      "matched_skills": [
+        "business analysis",
+        "communication",
+        "data analysis",
+        "excel",
+        "python",
+        "sql",
+        "statistics"
+      ],
+      "missing_skills": [
+        "power bi",
+        "tableau"
+      ]
+    },
+    {
+      "title": "Frontend Developer",
+      "company": "Example Web (synthetic)",
+      "tfidf_cosine": 0.1573,
+      "skill_match_pct": 85.7,
+      "combined_score": 0.4372,
+      "matched_skills": [
+        "css",
+        "git",
+        "html",
+        "javascript",
+        "react",
+        "testing"
+      ],
+      "missing_skills": [
+        "typescript"
+      ]
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "company": "Example AI (synthetic)",
+      "tfidf_cosine": 0.196,
+      "skill_match_pct": 66.7,
+      "combined_score": 0.3844,
+      "matched_skills": [
+        "llm",
+        "machine learning",
+        "nlp",
+        "python",
+        "rag",
+        "statistics"
+      ],
+      "missing_skills": [
+        "aws",
+        "docker",
+        "fastapi"
+      ]
+    },
+    {
+      "title": "Data Engineer",
+      "company": "Example Data (synthetic)",
+      "tfidf_cosine": 0.1866,
+      "skill_match_pct": 55.6,
+      "combined_score": 0.3344,
+      "matched_skills": [
+        "etl",
+        "linux",
+        "postgresql",
+        "python",
+        "sql"
+      ],
+      "missing_skills": [
+        "aws",
+        "ci/cd",
+        "data engineering",
+        "docker"
+      ]
+    }
+  ]
+}

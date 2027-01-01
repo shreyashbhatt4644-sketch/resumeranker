@@ -1,0 +1,2 @@
+# No third-party runtime dependencies - Python 3.10+ standard library only.
+# Tests use the stdlib unittest runner: python3 -m unittest discover -s tests -v
