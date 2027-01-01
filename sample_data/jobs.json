@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Data Analyst",
+    "company": "Example Analytics (synthetic)",
+    "description": "Data Analyst role: Python, SQL, Excel, data analysis, statistics, Tableau, Power BI, communication, business analysis. Build dashboards and reports."
+  },
+  {
+    "title": "Software Developer",
+    "company": "Example Tech (synthetic)",
+    "description": "Software Developer: Python, JavaScript, React, HTML, CSS, REST API, Git, SQL, testing, agile. Build web applications."
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Example Data (synthetic)",
+    "description": "Data Engineer: Python, SQL, ETL, data engineering, PostgreSQL, Docker, AWS, CI/CD, Linux. Build pipelines."
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Example AI (synthetic)",
+    "description": "ML Engineer: Python, machine learning, NLP, statistics, Docker, AWS, FastAPI, LLM, RAG. Deploy models."
+  },
+  {
+    "title": "Frontend Developer",
+    "company": "Example Web (synthetic)",
+    "description": "Frontend Developer: JavaScript, TypeScript, React, HTML, CSS, Git, testing. Build user interfaces."
+  }
+]

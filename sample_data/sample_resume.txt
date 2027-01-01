@@ -1,0 +1,2 @@
+Synthetic sample resume (fictional candidate).
+Software Developer / Data Analyst fresher. Python, SQL, JavaScript, React, HTML, CSS, Git, Linux, SQLite, PostgreSQL, REST API, Flask, data analysis, statistics, machine learning, NLP, RAG, LLM, ETL, Excel. Built projects with Python and SQL, dashboards, TF-IDF retrieval, testing and agile teamwork. Strong communication and business analysis skills.
